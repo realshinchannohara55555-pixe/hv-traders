@@ -1,0 +1,26 @@
+{
+  "name": "hv-traders-erp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "H.V. TRADERS ERP - Android + Windows",
+  "main": "electron/main.js",
+  "scripts": {
+    "prep": "node scripts/prep.js",
+    "android:add": "npx cap add android",
+    "android": "npm run prep && npx cap sync android && npx cap open android",
+    "win:dev": "npm run prep && electron .",
+    "win": "npm run prep && electron-builder --win --config electron-builder.json"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0",
+    "firebase": "^10.12.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0",
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}

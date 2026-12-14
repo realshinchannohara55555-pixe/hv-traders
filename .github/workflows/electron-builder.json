@@ -1,0 +1,8 @@
+{
+  "appId": "com.hvtraders.erp",
+  "productName": "HV Traders ERP",
+  "files": ["electron/**", "www/**", "package.json"],
+  "directories": { "output": "dist" },
+  "win": { "target": "nsis", "icon": "icons/icon.ico" },
+  "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true }
+}

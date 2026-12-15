@@ -10,7 +10,7 @@ function serve(){return new Promise(res=>{
   s.on('error',()=>res());s.listen(PORT,HOST,res)})}
 async function create(){
   await serve();
-  const w=new BrowserWindow({width:1280,height:820,backgroundColor:'#0b0b0b',autoHideMenuBar:true,title:'H.V. TRADERS ERP',icon:path.join(__dirname,'..','icons','icon.png')});
+  const w=new BrowserWindow({width:1280,height:820,backgroundColor:'#1e1410',autoHideMenuBar:true,title:'H.V. TRADERS ERP',icon:path.join(__dirname,'..','icons','icon.png')});
   w.webContents.setWindowOpenHandler(({url})=>{if(/^https?:/.test(url)){shell.openExternal(url);return{action:'deny'}}return{action:'allow'}});
   w.loadURL('http://'+HOST+':'+PORT+'/index.html')}
 app.whenReady().then(create);
